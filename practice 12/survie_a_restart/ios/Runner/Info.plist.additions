@@ -1,0 +1,5 @@
+<!-- Merge these keys into the existing ios/Runner/Info.plist inside its <dict>. -->
+<key>NSCameraUsageDescription</key>
+<string>We use the camera only when you choose to take a profile photo.</string>
+<key>NSPhotoLibraryUsageDescription</key>
+<string>We access your photo library only when you choose a profile photo.</string>

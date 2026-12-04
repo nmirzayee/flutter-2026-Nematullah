@@ -1,0 +1,4 @@
+Setup:
+  flutter create students_async
+  Copy lib/, analysis_options.yaml and NOTES.md from this folder into the new project (overwrite).
+  flutter pub get && flutter analyze && dart format . && flutter run
