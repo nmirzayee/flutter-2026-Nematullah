@@ -1,0 +1,8 @@
+{
+  "ENV": "prod",
+  "USE_FAKES": false,
+  "API_HOST": "6b12d25c346a7b14ea756c1d.mockapi.io",
+  "API_BASE_PATH": "/api/v1",
+  "CATALOGUE_HOST": "openlibrary.org",
+  "AUTH_HOST": "dummyjson.com"
+}

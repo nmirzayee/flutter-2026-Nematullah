@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- An open book; 108dp canvas, drawn inside the 66dp adaptive safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M31,39 C39,35 48,36 52.5,41 L52.5,73 C48,68.5 39,68 31,71.5 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M77,39 C69,35 60,36 55.5,41 L55.5,73 C60,68.5 69,68 77,71.5 Z" />
+    <path
+        android:fillColor="#F2C14E"
+        android:pathData="M64,37.5 L70,36.5 L70,50 L67,47.5 L64,50 Z" />
+</vector>
